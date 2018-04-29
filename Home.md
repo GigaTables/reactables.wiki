@@ -1,9 +1,19 @@
 ### Here are some basic examples of UI:
 
-![GigaTables basic view](https://github.com/GigaTables/gigatables/blob/master/GigaTables_basic_view.png)
+### Multiple select with Ctrl and Shift
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_basic_view.png)
 
-![GigaTables create item](https://github.com/GigaTables/gigatables/blob/master/GigaTables_create_item.png)
+### CRUD pop-ups
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_edit_item.png)
 
-![GigaTables edit item](https://github.com/GigaTables/gigatables/blob/master/GigaTables_edit_item.png)
+### Pagination + sorting
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_pagination_with_sort.png)
 
-![GigaTables delete items](https://github.com/GigaTables/gigatables/blob/master/GigaTables_delete_items.png)
+### Delete items
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_delete_items.png)
+
+### One-click cell edit
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_cell_edit.png)
+
+### Form styling (css+fieldset/legend)
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_form_styling.png)
