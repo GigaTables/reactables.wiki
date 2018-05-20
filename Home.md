@@ -17,3 +17,6 @@
 
 ### Form styling (css+fieldset/legend)
 ![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GigaTables_form_styling.png)
+
+### Plugins for table (ProgressBar/PieChart/Trends)
+![alt tag](https://raw.githubusercontent.com/GigaTables/reactables/master/screens/GT_plugins_for_table.png)
